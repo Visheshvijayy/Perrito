@@ -1,0 +1,16 @@
+    .root { -fx-background-color: linear-gradient(to bottom right, #a18cd1, #fbc2eb); -fx-font-family: 'Segoe UI', Arial, sans-serif; }
+    .mobile-card { -fx-background-color: white; -fx-background-radius: 30; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.25), 20, 0, 0, 10); -fx-padding: 25; }
+    .dark-mode-card { -fx-background-color: #2d3436; -fx-background-radius: 30; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.5), 20, 0, 0, 10); -fx-padding: 25; }
+    .title-text { -fx-font-size: 22px; -fx-font-weight: bold; -fx-text-fill: #2d3436; }
+    .button { -fx-background-color: #0984e3; -fx-text-fill: white; -fx-font-size: 14px; -fx-font-weight: bold; -fx-background-radius: 20; -fx-padding: 10 20; -fx-cursor: hand; }
+    .button:hover { -fx-background-color: #74b9ff; -fx-translate-y: -2px; }
+    .action-btn { -fx-background-color: #00b894; }
+    .action-btn:hover { -fx-background-color: #55efc4; }
+    .radio-button { -fx-font-size: 14px; -fx-font-weight: bold; -fx-text-fill: #636e72; }
+    .progress-bar { -fx-pref-height: 18px; }
+    .progress-bar > .track { -fx-background-color: #dfe6e9; -fx-background-radius: 10; -fx-background-insets: 0; }
+    .progress-bar > .bar { -fx-background-radius: 10; -fx-background-insets: 0; }
+    #hunger-bar > .bar { -fx-background-color: linear-gradient(to right, #ff7675, #d63031); }
+    #happiness-bar > .bar { -fx-background-color: linear-gradient(to right, #ffeaa7, #fdcb6e); }
+    #energy-bar > .bar { -fx-background-color: linear-gradient(to right, #55efc4, #00b894); }
+    #cleanliness-bar > .bar { -fx-background-color: linear-gradient(to right, #74b9ff, #0984e3); }
